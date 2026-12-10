@@ -8164,12 +8164,12 @@
     },
     {
       "id": "St-T-K-S-01",
-      "name": "片面 - 趣味活動名刺縦向き",
+      "name": "片面 - 自営業名刺縦向き",
       "category": [
         "縦向き"
       ],
       "designStyle": [
-        "趣味活動名刺"
+        "自営業名刺"
       ],
       "popularity": 89,
       "createdDate": "2026-07-13T00:00:00Z",
@@ -8186,12 +8186,12 @@
     },
     {
       "id": "St-T-K-S-02",
-      "name": "片面 - 趣味活動名刺縦向き",
+      "name": "片面 - 自営業名刺縦向き",
       "category": [
         "縦向き"
       ],
       "designStyle": [
-        "趣味活動名刺"
+        "自営業名刺"
       ],
       "popularity": 89,
       "createdDate": "2026-07-13T00:00:00Z",
@@ -8230,12 +8230,12 @@
     },
     {
       "id": "St-Y-K-S-01",
-      "name": "片面 - 趣味活動名刺横向き",
+      "name": "片面 - 自営業名刺横向き",
       "category": [
         "横向き"
       ],
       "designStyle": [
-        "趣味活動名刺"
+        "自営業名刺"
       ],
       "popularity": 89,
       "createdDate": "2026-07-13T00:00:00Z",
@@ -8252,12 +8252,12 @@
     },
     {
       "id": "St-Y-K-S-02",
-      "name": "片面 - 趣味活動名刺横向き",
+      "name": "片面 - 自営業名刺横向き",
       "category": [
         "横向き"
       ],
       "designStyle": [
-        "趣味活動名刺"
+        "自営業名刺"
       ],
       "popularity": 89,
       "createdDate": "2026-07-13T00:00:00Z",
@@ -8271,11 +8271,319 @@
       },
       "cardType": "oneside",
       "omoteura_flg": 0
+    },
+    {
+      "id": "St-T-R-P-01",
+      "name": "両面 - 自営業名刺縦向き",
+      "category": [
+        "縦向き"
+      ],
+      "designStyle": [
+        "自営業名刺"
+      ],
+      "popularity": 89,
+      "createdDate": "2026-12-10T00:00:00+09:00",
+      "imageUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-T-R-P-01_original.jpg",
+      "thumbnailUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-T-R-P-01_thumbnail.jpg",
+      "isFavorite": false,
+      "previewColors": {
+        "background": "#FFFFFF",
+        "text": "#664E28",
+        "accent": "#EFECE7"
+      },
+      "cardType": "folded",
+      "omoteura_flg": 0
+    },
+    {
+      "id": "St-T-R-P-02",
+      "name": "両面 - 自営業名刺縦向き",
+      "category": [
+        "縦向き"
+      ],
+      "designStyle": [
+        "自営業名刺"
+      ],
+      "popularity": 89,
+      "createdDate": "2026-12-10T00:00:00+09:00",
+      "imageUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-T-R-P-02_original.jpg",
+      "thumbnailUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-T-R-P-02_thumbnail.jpg",
+      "isFavorite": false,
+      "previewColors": {
+        "background": "#FFFFFF",
+        "text": "#FFFFFF",
+        "accent": "#7FCBC6"
+      },
+      "cardType": "folded",
+      "omoteura_flg": 0
+    },
+    {
+      "id": "St-T-R-P-03",
+      "name": "両面 - 自営業名刺縦向き",
+      "category": [
+        "縦向き"
+      ],
+      "designStyle": [
+        "自営業名刺"
+      ],
+      "popularity": 89,
+      "createdDate": "2026-12-10T00:00:00+09:00",
+      "imageUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-T-R-P-03_original.jpg",
+      "thumbnailUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-T-R-P-03_thumbnail.jpg",
+      "isFavorite": false,
+      "previewColors": {
+        "background": "#FFFFFF",
+        "text": "#FFFFFF",
+        "accent": "#0BD38B"
+      },
+      "cardType": "folded",
+      "omoteura_flg": 0
+    },
+    {
+      "id": "St-T-R-P-04",
+      "name": "両面 - 自営業名刺縦向き",
+      "category": [
+        "縦向き"
+      ],
+      "designStyle": [
+        "自営業名刺"
+      ],
+      "popularity": 89,
+      "createdDate": "2026-12-10T00:00:00+09:00",
+      "imageUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-T-R-P-04_original.jpg",
+      "thumbnailUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-T-R-P-04_thumbnail.jpg",
+      "isFavorite": false,
+      "previewColors": {
+        "background": "#FFFFFF",
+        "text": "#FFFFFF",
+        "accent": "#ED6356"
+      },
+      "cardType": "folded",
+      "omoteura_flg": 0
+    },
+    {
+      "id": "St-T-R-P-05",
+      "name": "両面 - 自営業名刺縦向き",
+      "category": [
+        "縦向き"
+      ],
+      "designStyle": [
+        "自営業名刺"
+      ],
+      "popularity": 89,
+      "createdDate": "2026-12-10T00:00:00+09:00",
+      "imageUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-T-R-P-05_original.jpg",
+      "thumbnailUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-T-R-P-05_thumbnail.jpg",
+      "isFavorite": false,
+      "previewColors": {
+        "background": "#FFFFFF",
+        "text": "#FFFFFF",
+        "accent": "#5E56EF"
+      },
+      "cardType": "folded",
+      "omoteura_flg": 0
+    },
+    {
+      "id": "St-T-R-S-01",
+      "name": "両面 - ショップカード縦向き",
+      "category": [
+        "縦向き"
+      ],
+      "designStyle": [
+        "ショップカード"
+      ],
+      "popularity": 89,
+      "createdDate": "2026-12-10T00:00:00+09:00",
+      "imageUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-T-R-S-01_original.jpg",
+      "thumbnailUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-T-R-S-01_thumbnail.jpg",
+      "isFavorite": false,
+      "previewColors": {
+        "background": "#FFFFFF",
+        "text": "#FFFFFF",
+        "accent": "#3A2912"
+      },
+      "cardType": "folded",
+      "omoteura_flg": 0
+    },
+    {
+      "id": "St-T-R-S-02",
+      "name": "両面 - ショップカード縦向き",
+      "category": [
+        "縦向き"
+      ],
+      "designStyle": [
+        "ショップカード"
+      ],
+      "popularity": 89,
+      "createdDate": "2026-12-10T00:00:00+09:00",
+      "imageUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-T-R-S-02_original.jpg",
+      "thumbnailUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-T-R-S-02_thumbnail.jpg",
+      "isFavorite": false,
+      "previewColors": {
+        "background": "#FFFFFF",
+        "text": "#FFFFFF",
+        "accent": "#AAB627"
+      },
+      "cardType": "folded",
+      "omoteura_flg": 0
+    },
+    {
+      "id": "St-Y-R-P-01",
+      "name": "両面 - 自営業名刺横向き",
+      "category": [
+        "横向き"
+      ],
+      "designStyle": [
+        "自営業名刺"
+      ],
+      "popularity": 89,
+      "createdDate": "2026-12-10T00:00:00+09:00",
+      "imageUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-Y-R-P-01_original.jpg",
+      "thumbnailUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-Y-R-P-01_thumbnail.jpg",
+      "isFavorite": false,
+      "previewColors": {
+        "background": "#FFFFFF",
+        "text": "#664E28",
+        "accent": "#EFECE7"
+      },
+      "cardType": "folded",
+      "omoteura_flg": 0
+    },
+    {
+      "id": "St-Y-R-P-02",
+      "name": "両面 - 自営業名刺横向き",
+      "category": [
+        "横向き"
+      ],
+      "designStyle": [
+        "自営業名刺"
+      ],
+      "popularity": 89,
+      "createdDate": "2026-12-10T00:00:00+09:00",
+      "imageUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-Y-R-P-02_original.jpg",
+      "thumbnailUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-Y-R-P-02_thumbnail.jpg",
+      "isFavorite": false,
+      "previewColors": {
+        "background": "#FFFFFF",
+        "text": "#FFFFFF",
+        "accent": "#4D47A0"
+      },
+      "cardType": "folded",
+      "omoteura_flg": 0
+    },
+    {
+      "id": "St-Y-R-P-03",
+      "name": "両面 - 自営業名刺横向き",
+      "category": [
+        "横向き"
+      ],
+      "designStyle": [
+        "自営業名刺"
+      ],
+      "popularity": 89,
+      "createdDate": "2026-12-10T00:00:00+09:00",
+      "imageUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-Y-R-P-03_original.jpg",
+      "thumbnailUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-Y-R-P-03_thumbnail.jpg",
+      "isFavorite": false,
+      "previewColors": {
+        "background": "#FFFFFF",
+        "text": "#FFFFFF",
+        "accent": "#0BD38B"
+      },
+      "cardType": "folded",
+      "omoteura_flg": 0
+    },
+    {
+      "id": "St-Y-R-P-04",
+      "name": "両面 - 自営業名刺横向き",
+      "category": [
+        "横向き"
+      ],
+      "designStyle": [
+        "自営業名刺"
+      ],
+      "popularity": 89,
+      "createdDate": "2026-12-10T00:00:00+09:00",
+      "imageUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-Y-R-P-04_original.jpg",
+      "thumbnailUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-Y-R-P-04_thumbnail.jpg",
+      "isFavorite": false,
+      "previewColors": {
+        "background": "#FFFFFF",
+        "text": "#FFFFFF",
+        "accent": "#ED6356"
+      },
+      "cardType": "folded",
+      "omoteura_flg": 0
+    },
+    {
+      "id": "St-Y-R-P-05",
+      "name": "両面 - 自営業名刺横向き",
+      "category": [
+        "横向き"
+      ],
+      "designStyle": [
+        "自営業名刺"
+      ],
+      "popularity": 89,
+      "createdDate": "2026-12-10T00:00:00+09:00",
+      "imageUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-Y-R-P-05_original.jpg",
+      "thumbnailUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-Y-R-P-05_thumbnail.jpg",
+      "isFavorite": false,
+      "previewColors": {
+        "background": "#FFFFFF",
+        "text": "#FFFFFF",
+        "accent": "#5E56EF"
+      },
+      "cardType": "folded",
+      "omoteura_flg": 0
+    },
+    {
+      "id": "St-Y-R-S-01",
+      "name": "両面 - ショップカード横向き",
+      "category": [
+        "横向き"
+      ],
+      "designStyle": [
+        "ショップカード"
+      ],
+      "popularity": 89,
+      "createdDate": "2026-12-10T00:00:00+09:00",
+      "imageUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-Y-R-S-01_original.jpg",
+      "thumbnailUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-Y-R-S-01_thumbnail.jpg",
+      "isFavorite": false,
+      "previewColors": {
+        "background": "#FFFFFF",
+        "text": "#FFFFFF",
+        "accent": "#292D0F"
+      },
+      "cardType": "folded",
+      "omoteura_flg": 0
+    },
+    {
+      "id": "St-Y-R-S-02",
+      "name": "両面 - ショップカード横向き",
+      "category": [
+        "横向き"
+      ],
+      "designStyle": [
+        "ショップカード"
+      ],
+      "popularity": 89,
+      "createdDate": "2026-12-10T00:00:00+09:00",
+      "imageUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-Y-R-S-02_original.jpg",
+      "thumbnailUrl": "https://global.bizicard.net/static/html/papatto_meishi/template_images/St/St-Y-R-S-02_thumbnail.jpg",
+      "isFavorite": false,
+      "previewColors": {
+        "background": "#FFFFFF",
+        "text": "#FFFFFF",
+        "accent": "#6D5D4F"
+      },
+      "cardType": "folded",
+      "omoteura_flg": 0
     }
   ],
   "metadata": {
     "version": "1.0",
-    "lastUpdated": "2026-07-13T00:00:00Z",
-    "totalCount": 376
+    "lastUpdated": "2026-12-10T10:45:28Z",
+    "totalCount": 390
   }
 }
